@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ComputerBuilder.ConsoleApp/ComputerBuilder.ConsoleApp.csproj" />
+  <Project Path="ComputerBuilder.Library/ComputerBuilder.Library.csproj" />
+</Solution>
